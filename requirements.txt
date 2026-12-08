@@ -55,7 +55,7 @@ et-xmlfile==1.1.0
 executing==0.8.3
 facexlib==0.2.3
 fastjsonschema==2.16.1
-filelock==3.7.1
+filelock==4.3.0
 filterpy==1.4.5
 flake8==4.0.1
 flatbuffers==1.12
