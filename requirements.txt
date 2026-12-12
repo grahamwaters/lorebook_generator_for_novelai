@@ -194,7 +194,7 @@ qtconsole==5.1.1
 QtPy==1.9.0
 Quandl==3.7.0
 ratelimit==2.2.1
-ray==1.13.0
+ray==2.57.0
 regex==2022.9.13
 requests==2.27.1
 requests-file==1.5.1
