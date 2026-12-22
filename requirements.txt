@@ -265,5 +265,5 @@ xmltodict==0.13.0
 yapf==0.32.0
 yarl==1.7.2
 yfinance==0.1.74
-zeep==4.1.0
+zeep==5.0.0
 zipp==3.8.0
